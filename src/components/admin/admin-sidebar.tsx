@@ -26,7 +26,7 @@ const menuItems = [
   { href: "/admin/dashboard", label: "Dashboard", icon: LayoutDashboard },
   { href: "/admin/dashboard/notices", label: "Manage Notices", icon: Newspaper },
   { href: "/admin/dashboard/lost-and-found", label: "Manage L&F", icon: Box },
-  { href: "#", label: "Manage Canteen", icon: Utensils, disabled: true },
+  { href: "/admin/dashboard/canteen", label: "Manage Canteen", icon: Utensils },
 ];
 
 export function AdminSidebar() {

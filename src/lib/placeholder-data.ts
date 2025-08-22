@@ -1,4 +1,5 @@
-import type { Institution, LostAndFoundItem, Notice } from './types';
+
+import type { Institution, LostAndFoundItem, Notice, CanteenMenuItem } from './types';
 
 export const institutions: Institution[] = [
   { id: '1', name: 'Apex Institute of Technology' },
@@ -91,4 +92,49 @@ export const notices: Notice[] = [
         date: '2024-07-20',
         isPinned: true,
     }
-]
+];
+
+export const canteenMenu: CanteenMenuItem[] = [
+  {
+    id: '1',
+    name: 'Vegetable Biryani',
+    category: 'Lunch Special',
+    price: 75,
+    isAvailable: true,
+  },
+  {
+    id: '2',
+    name: 'Hot and Sour Soup',
+    category: 'Evening Snack',
+    price: 40,
+    isAvailable: true,
+  },
+  {
+    id: '3',
+    name: 'Margherita Pizza',
+    category: 'Dinner Special',
+    price: 120,
+    isAvailable: false,
+  },
+  {
+    id: '4',
+    name: 'Masala Dosa',
+    category: 'Lunch Special',
+    price: 60,
+    isAvailable: true,
+  },
+  {
+    id: '5',
+    name: 'Samosa (2 pcs)',
+    category: 'Evening Snack',
+    price: 25,
+    isAvailable: true,
+  },
+   {
+    id: '6',
+    name: 'Cold Coffee',
+    category: 'Beverage',
+    price: 50,
+    isAvailable: true,
+  },
+];

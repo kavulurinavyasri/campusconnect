@@ -1,3 +1,4 @@
+
 export type Institution = {
   id: string;
   name: string;
@@ -24,3 +25,11 @@ export type Notice = {
     date: string;
     isPinned: boolean;
 }
+
+export type CanteenMenuItem = {
+  id: string;
+  name: string;
+  category: 'Lunch Special' | 'Evening Snack' | 'Dinner Special' | 'Beverage';
+  price: number;
+  isAvailable: boolean;
+};
