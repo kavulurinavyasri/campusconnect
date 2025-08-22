@@ -1,3 +1,4 @@
+
 "use client";
 
 import { usePathname } from "next/navigation";
@@ -23,8 +24,8 @@ import {
 
 const menuItems = [
   { href: "/admin/dashboard", label: "Dashboard", icon: LayoutDashboard },
-  { href: "#", label: "Manage Notices", icon: Newspaper },
-  { href: "#", label: "Manage L&F", icon: Box, disabled: true },
+  { href: "/admin/dashboard/notices", label: "Manage Notices", icon: Newspaper },
+  { href: "/admin/dashboard/lost-and-found", label: "Manage L&F", icon: Box },
   { href: "#", label: "Manage Canteen", icon: Utensils, disabled: true },
 ];
 
@@ -50,7 +51,7 @@ export function AdminSidebar() {
               <SidebarMenuButton
                 href={item.href}
                 asChild
-                isActive={pathname === item.href}
+                isActive={pathname.startsWith(item.href) && (item.href !== '/admin/dashboard' || pathname === '/admin/dashboard')}
                 tooltip={item.label}
                 disabled={item.disabled}
               >
