@@ -1,3 +1,5 @@
+"use client";
+
 import { notices } from "@/lib/placeholder-data";
 import { Button } from "../ui/button";
 import { Pin } from "lucide-react";
