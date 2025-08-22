@@ -1,11 +1,7 @@
-
 import type { Institution, LostAndFoundItem, Notice, CanteenMenuItem } from './types';
 
 export const institutions: Institution[] = [
   { id: '1', name: 'Apex Institute of Technology' },
-  { id: '2', name: 'Meridian University' },
-  { id: '3', name: 'St. Xavier\'s College' },
-  { id: '4', name: 'Pinnacle School of Business' },
 ];
 
 export const lostAndFoundItems: LostAndFoundItem[] = [
